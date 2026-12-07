@@ -225,7 +225,7 @@
             { "source": "passen", "target": "to try on" },
             { "source": "het is the kort", "target": "it is too short" },
             { "source": "het is te lang", "target": "it is too long" },
-            { "source": "het is te wijd", "target": "it is too wide" },
+            { "source": "het is te wijd", "target": "it is too big" },
             { "source": "het is te strak", "target": "it is too tight" }
           ]
         },
